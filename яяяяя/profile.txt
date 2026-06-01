@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Личный кабинет</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">ServiceDesk</div>
+
+    <nav>
+        <a href="index.html">Вход</a>
+        <a href="register.html">Регистрация</a>
+        <a href="create.html">Создать заявку</a>
+        <a href="profile.html">Личный кабинет</a>
+        <a href="admin.html">Админ</a>
+    </nav>
+</header>
+
+<main>
+
+<div class="container">
+
+<h1>Личный кабинет</h1>
+
+<h2 style="margin-bottom:20px;">
+Мои заявки
+</h2>
+
+<div class="orders-grid">
+
+<div class="order-card">
+    <div class="order-id">#1001</div>
+    <div class="order-title">Ремонт ноутбука ASUS</div>
+    <div class="order-date">12.04.2025</div>
+    <span class="order-status done">Исполнена</span>
+</div>
+
+<div class="order-card">
+    <div class="order-id">#1002</div>
+    <div class="order-title">Установка Windows 11</div>
+    <div class="order-date">17.04.2025</div>
+    <span class="order-status done">Исполнена</span>
+</div>
+
+<div class="order-card">
+    <div class="order-id">#1003</div>
+    <div class="order-title">Замена SSD</div>
+    <div class="order-date">22.04.2025</div>
+    <span class="order-status work">В работе</span>
+</div>
+
+<div class="order-card">
+    <div class="order-id">#1004</div>
+    <div class="order-title">Настройка принтера</div>
+    <div class="order-date">01.05.2025</div>
+    <span class="order-status done">Исполнена</span>
+</div>
+
+<div class="order-card">
+    <div class="order-id">#1005</div>
+    <div class="order-title">Чистка ноутбука</div>
+    <div class="order-date">09.05.2025</div>
+    <span class="order-status new">Новая</span>
+</div>
+
+<div class="order-card">
+    <div class="order-id">#1006</div>
+    <div class="order-title">Диагностика ПК</div>
+    <div class="order-date">15.05.2025</div>
+    <span class="order-status done">Завершена</span>
+</div>
+
+</div>
+
+</div>
+
+</main>
+
+<footer>
+    © 2025 ServiceDesk. Все права защищены.
+</footer>
+
+</body>
+</html>

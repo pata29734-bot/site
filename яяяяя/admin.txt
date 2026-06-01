@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Панель администратора</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">ServiceDesk</div>
+
+    <nav>
+        <a href="index.html">Вход</a>
+        <a href="register.html">Регистрация</a>
+        <a href="create.html">Создать заявку</a>
+        <a href="profile.html">Личный кабинет</a>
+        <a href="admin.html">Админ</a>
+    </nav>
+</header>
+
+<main>
+
+<div class="container">
+
+<h1>Панель администратора</h1>
+
+
+<div class="admin-top">
+    <input type="text" placeholder="Поиск заявки...">
+</div>
+
+<table class="table">
+
+<tr>
+    <th>ID</th>
+    <th>Клиент</th>
+    <th>Проблема</th>
+    <th>Статус</th>
+    <th>Действия</th>
+</tr>
+
+<tr>
+    <td>201</td>
+    <td>Иванов И.И.</td>
+    <td>Не включается ноутбук</td>
+    <td>
+        <select class="status-select">
+            <option>Новая</option>
+            <option selected>В работе</option>
+            <option>Исполнена</option>
+            <option>Завершена</option>
+        </select>
+    </td>
+    <td>
+        <button class="action-btn view-btn">Открыть</button>
+        <button class="action-btn delete-btn">Удалить</button>
+    </td>
+</tr>
+
+<tr>
+    <td>202</td>
+    <td>Петров А.А.</td>
+    <td>Установка Windows</td>
+    <td>
+        <select class="status-select">
+            <option>Новая</option>
+            <option>В работе</option>
+            <option selected>Исполнена</option>
+            <option>Завершена</option>
+        </select>
+    </td>
+    <td>
+        <button class="action-btn view-btn">Открыть</button>
+        <button class="action-btn delete-btn">Удалить</button>
+    </td>
+</tr>
+
+<tr>
+    <td>203</td>
+    <td>Сидоров В.В.</td>
+    <td>Замена SSD</td>
+    <td>
+        <select class="status-select">
+            <option selected>Новая</option>
+            <option>В работе</option>
+            <option>Исполнена</option>
+            <option>Завершена</option>
+        </select>
+    </td>
+    <td>
+        <button class="action-btn view-btn">Открыть</button>
+        <button class="action-btn delete-btn">Удалить</button>
+    </td>
+</tr>
+
+<tr>
+    <td>204</td>
+    <td>Кузнецов Д.Д.</td>
+    <td>Настройка сети</td>
+    <td>
+        <select class="status-select">
+            <option>Новая</option>
+            <option>В работе</option>
+            <option>Исполнена</option>
+            <option selected>Завершена</option>
+        </select>
+    </td>
+    <td>
+        <button class="action-btn view-btn">Открыть</button>
+        <button class="action-btn delete-btn">Удалить</button>
+    </td>
+</tr>
+
+<tr>
+    <td>205</td>
+    <td>Смирнов С.С.</td>
+    <td>Настройка принтера</td>
+    <td>
+        <select class="status-select">
+            <option>Новая</option>
+            <option selected>В работе</option>
+            <option>Исполнена</option>
+            <option>Завершена</option>
+        </select>
+    </td>
+    <td>
+        <button class="action-btn view-btn">Открыть</button>
+        <button class="action-btn delete-btn">Удалить</button>
+    </td>
+</tr>
+
+</table>
+
+</div>
+
+</main>
+
+<footer>
+    © 2025 ServiceDesk. Все права защищены.
+</footer>
+
+</body>
+</html>
